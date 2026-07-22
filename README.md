@@ -140,4 +140,3 @@ This project is licensed under the MIT License. See [`LICENSE`](LICENSE).
 ## Telegram
 
 - Channel: [@schmitzws](https://t.me/schmitzws)
-- Contact: [@schmi7zz](https://t.me/schmi7zz)
