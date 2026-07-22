@@ -140,4 +140,3 @@ bash <(curl -fsSL https://raw.githubusercontent.com/schmi7zz/xray_uuid_rotator/m
 ## تلگرام
 
 - کانال: [@schmitzws](https://t.me/schmitzws)
-- ارتباط: [@schmi7zz](https://t.me/schmi7zz)
